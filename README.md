@@ -21,3 +21,4 @@ Work on branch `task-1`, commit frequently. Example commit messages:
 - Save raw CSV per bank to `data/raw`
 - Load raw CSVs, deduplicate, normalize dates, drop missing review text
 - Save final CSV with columns: review, rating, date, bank, source
+
